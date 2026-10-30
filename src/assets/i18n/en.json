@@ -189,7 +189,7 @@
       },
       "contact": {
         "title": "Contact Form",
-        "content": "When you write to us through the contact form, your browser sends your name, email address and message over an encrypted connection to a script at contact.yinside.de. The script runs on a web hosting account with netcup GmbH, Daimlerstraße 25, 76185 Karlsruhe, Germany; netcup acts as our processor under a data processing agreement pursuant to Art. 28 GDPR. The servers are located in Germany; no data is transferred to third countries. The script stores nothing and immediately forwards your message as an email to our mailbox. We use your details only to answer your request. The legal basis is Art. 6(1)(b) GDPR if your request relates to a contract, otherwise Art. 6(1)(f) GDPR; our legitimate interest is answering your request.",
+        "content": "When you write to us through the contact form, your browser sends your name, email address and message over an encrypted connection to a script at contact.yinside.de. The script runs on a web hosting account with netcup GmbH, Emmy-Noether-Straße 10, 76131 Karlsruhe, Germany; netcup acts as our processor under a data processing agreement pursuant to Art. 28 GDPR. The servers are located in Germany; no data is transferred to third countries. The script stores nothing and immediately forwards your message as an email to our mailbox. We use your details only to answer your request. The legal basis is Art. 6(1)(b) GDPR if your request relates to a contract, otherwise Art. 6(1)(f) GDPR; our legitimate interest is answering your request.",
         "storage": "The web server of contact.yinside.de writes access and error logs (including IP address and time), which are deleted after 3 days at the latest. We delete your message once your request has been dealt with, unless statutory retention obligations apply."
       },
       "rights": {
@@ -208,7 +208,7 @@
         "title": "Right to Object",
         "content": "Where we process your data on the basis of Art. 6(1)(f) GDPR, that is for the server logs and for contact form requests that do not relate to a contract, you have the right to object to this processing at any time on grounds relating to your particular situation (Art. 21(1) GDPR). We will then no longer process your data unless we can demonstrate compelling legitimate grounds for the processing which override your interests, rights and freedoms, or the processing serves the establishment, exercise or defence of legal claims. A simple message to {email} is enough to object."
       },
-      "updated": "Last updated: 20 October 2026"
+      "updated": "Last updated: 30 October 2026"
     }
   },
   "contact": {
